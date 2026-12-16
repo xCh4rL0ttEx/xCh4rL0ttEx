@@ -1,16 +1,79 @@
-## Hi there 👋
+<a href="https://xch4rl0ttex.github.io"><img src="images/banner.png" alt="xCh4rL0ttEx: MCBE Script Developer, CEO of Sentinel Systems, Gamer girl, Alt girl" width="100%"></a>
 
-<!--
-**xCh4rL0ttEx/xCh4rL0ttEx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm xCh4rL0ttEx
 
-Here are some ideas to get you started:
+**MCBE script developer and CEO of Sentinel Systems.** I write scripts for Minecraft Bedrock and build tools that keep servers safer. Gamer girl with black eyeliner, big headphones and an energy drink never far away.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Focus:** Script API systems and add-ons for Minecraft Bedrock
+- **Website:** [xch4rl0ttex.github.io](https://xch4rl0ttex.github.io)
+- **Location:** Sheffield, UK
+- **Running:** [Sentinel-Database](https://sentinel-database.org/), co-owned and run with a small team of devs
+- **Contact:** [xcharl0ttex on Discord](https://discord.com/users/1301679891724501004)
+
+---
+
+## Tech & Tools
+
+**Languages**
+
+<img src="images/badges/cpp.svg" alt="C++" height="38">
+<img src="images/badges/python.svg" alt="Python" height="38">
+<img src="images/badges/java.svg" alt="Java" height="38">
+<img src="images/badges/csharp.svg" alt="C#" height="38">
+<img src="images/badges/lua.svg" alt="Lua" height="38">
+<img src="images/badges/rust.svg" alt="Rust" height="38">
+<img src="images/badges/javascript.svg" alt="JavaScript" height="38">
+<img src="images/badges/typescript.svg" alt="TypeScript" height="38">
+
+**Minecraft Bedrock**
+
+<img src="images/badges/script-api.svg" alt="Script API" height="38">
+<img src="images/badges/behaviour-packs.svg" alt="Behaviour packs" height="38">
+<img src="images/badges/resource-packs.svg" alt="Resource packs" height="38">
+<img src="images/badges/json-ui.svg" alt="JSON UI" height="38">
+<img src="images/badges/custom-entities.svg" alt="Custom entities and items" height="38">
+<img src="images/badges/moderation-tools.svg" alt="Moderation tools" height="38">
+
+**Web and tools**
+
+<img src="images/badges/html.svg" alt="HTML" height="38">
+<img src="images/badges/css.svg" alt="CSS" height="38">
+<img src="images/badges/rest-apis.svg" alt="REST APIs" height="38">
+<img src="images/badges/discord-webhooks.svg" alt="Discord webhooks" height="38">
+<img src="images/badges/git-github.svg" alt="Git and GitHub" height="38">
+<img src="images/badges/vs-code.svg" alt="VS Code" height="38">
+<img src="images/badges/bds.svg" alt="Bedrock Dedicated Server" height="38">
+
+---
+
+## Projects
+
+### [Sentinel-Database](https://sentinel-database.org/)
+
+An automated Minecraft behaviour reporting and archival system. It logs, verifies and archives player behaviour across servers, so repeat offenders can't just hop to the next one.
+
+| Area | What it covers |
+| :--- | :--- |
+| **Reporting** | Minecraft reports, Discord reports, report archives, evidence media |
+| **Tracking** | Hacker stats, flagged players, escalations, suspicious keywords |
+| **Lookups** | XUID, Minecraft UUID, Discord ID |
+| **Sharing** | Partner networks, shared reports, shared news |
+| **Admin** | Admin hub, Sentinel AI, Discord bot |
+
+### Sentinel Systems
+
+The company that owns and operates Sentinel-Database. I'm the founder and CEO.
+
+---
+
+## Off the keyboard
+
+- **Driving:** a fully rebuilt 2007 Subaru Impreza WRX on E85. Built, not bought
+- **Playing:** Minecraft, Fallout 4, Skyrim, Mirror's Edge Catalyst, Dying Light 2 and The Witcher 3. Single player mostly
+- **Listening to:** the same few songs on loop
+
+More about all of it on [my website](https://xch4rl0ttex.github.io).
+
+---
+
+<sub>© 2026 xCh4rL0ttEx. All rights reserved. Please don't copy or reuse the text or images.</sub>
