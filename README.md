@@ -2,7 +2,8 @@
 
 # Hey there, I'm xCh4rL0ttEx
 
-**MCBE script developer and CEO of Sentinel Systems.** I write scripts for Minecraft Bedrock and build tools that keep servers safer. Gamer girl with black eyeliner, big headphones and an energy drink never far away.
+**MCBE script developer and CEO of Sentinel Systems.** I write scripts for Minecraft Bedrock and build tools that keep servers safer.
+Gamer girl with black eyeliner, big headphones and an energy drink never far away.
 
 - **Focus:** Script API systems and add-ons for Minecraft Bedrock
 - **Website:** [xch4rl0ttex.github.io](https://xch4rl0ttex.github.io)
