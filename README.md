@@ -16,33 +16,39 @@
 
 **Languages**
 
-<img src="images/badges/cpp.svg" alt="C++" height="38">
-<img src="images/badges/python.svg" alt="Python" height="38">
-<img src="images/badges/java.svg" alt="Java" height="38">
-<img src="images/badges/csharp.svg" alt="C#" height="38">
-<img src="images/badges/lua.svg" alt="Lua" height="38">
-<img src="images/badges/rust.svg" alt="Rust" height="38">
-<img src="images/badges/javascript.svg" alt="JavaScript" height="38">
-<img src="images/badges/typescript.svg" alt="TypeScript" height="38">
+<p>
+  <img src="images/badges/cpp.svg" alt="C++" height="38">
+  <img src="images/badges/python.svg" alt="Python" height="38">
+  <img src="images/badges/java.svg" alt="Java" height="38">
+  <img src="images/badges/csharp.svg" alt="C#" height="38">
+  <img src="images/badges/lua.svg" alt="Lua" height="38">
+  <img src="images/badges/rust.svg" alt="Rust" height="38">
+  <img src="images/badges/javascript.svg" alt="JavaScript" height="38">
+  <img src="images/badges/typescript.svg" alt="TypeScript" height="38">
+</p>
 
 **Minecraft Bedrock**
 
-<img src="images/badges/script-api.svg" alt="Script API" height="38">
-<img src="images/badges/behaviour-packs.svg" alt="Behaviour packs" height="38">
-<img src="images/badges/resource-packs.svg" alt="Resource packs" height="38">
-<img src="images/badges/json-ui.svg" alt="JSON UI" height="38">
-<img src="images/badges/custom-entities.svg" alt="Custom entities and items" height="38">
-<img src="images/badges/moderation-tools.svg" alt="Moderation tools" height="38">
+<p>
+  <img src="images/badges/script-api.svg" alt="Script API" height="38">
+  <img src="images/badges/behaviour-packs.svg" alt="Behaviour packs" height="38">
+  <img src="images/badges/resource-packs.svg" alt="Resource packs" height="38">
+  <img src="images/badges/json-ui.svg" alt="JSON UI" height="38">
+  <img src="images/badges/custom-entities.svg" alt="Custom entities and items" height="38">
+  <img src="images/badges/moderation-tools.svg" alt="Moderation tools" height="38">
+</p>
 
 **Web and tools**
 
-<img src="images/badges/html.svg" alt="HTML" height="38">
-<img src="images/badges/css.svg" alt="CSS" height="38">
-<img src="images/badges/rest-apis.svg" alt="REST APIs" height="38">
-<img src="images/badges/discord-webhooks.svg" alt="Discord webhooks" height="38">
-<img src="images/badges/git-github.svg" alt="Git and GitHub" height="38">
-<img src="images/badges/vs-code.svg" alt="VS Code" height="38">
-<img src="images/badges/bds.svg" alt="Bedrock Dedicated Server" height="38">
+<p>
+  <img src="images/badges/html.svg" alt="HTML" height="38">
+  <img src="images/badges/css.svg" alt="CSS" height="38">
+  <img src="images/badges/rest-apis.svg" alt="REST APIs" height="38">
+  <img src="images/badges/discord-webhooks.svg" alt="Discord webhooks" height="38">
+  <img src="images/badges/git-github.svg" alt="Git and GitHub" height="38">
+  <img src="images/badges/vs-code.svg" alt="VS Code" height="38">
+  <img src="images/badges/bds.svg" alt="Bedrock Dedicated Server" height="38">
+</p>
 
 ---
 
