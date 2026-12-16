@@ -1,6 +1,6 @@
 <a href="https://xch4rl0ttex.github.io"><img src="images/banner.png" alt="xCh4rL0ttEx: MCBE Script Developer, CEO of Sentinel Systems, Gamer girl, Alt girl" width="100%"></a>
 
-# Hey, I'm xCh4rL0ttEx
+# Hey there, I'm xCh4rL0ttEx
 
 **MCBE script developer and CEO of Sentinel Systems.** I write scripts for Minecraft Bedrock and build tools that keep servers safer. Gamer girl with black eyeliner, big headphones and an energy drink never far away.
 
