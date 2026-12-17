@@ -5,17 +5,17 @@
 **MCBE script developer and CEO of Sentinel Systems.** I write scripts for Minecraft Bedrock and build tools that keep servers safer.
 Gamer girl with black eyeliner, big headphones and an energy drink never far away.
 
-- **Focus:** Script API systems and add-ons for Minecraft Bedrock
+- **Focus:** Script API Systems and Add-Ons for Minecraft Bedrock Edition.
 - **Website:** [xcharlottex.info](https://xcharlottex.info)
-- **Location:** Sheffield, United Kingdom
-- **Running:** [Sentinel-Database](https://sentinel-database.org/), co-owned and run with a small team of devs
-- **Contact:** [xcharl0ttex on Discord](https://discord.com/users/1301679891724501004)
+- **Location:** [Sheffield, United Kingdom](https://maps.app.goo.gl/U6FiuC726irkio5a6)
+- **Running:** [Sentinel-Database](https://sentinel-database.org/), Co-Owned and Run with a small team of developers.
+- **Contact:** [xCh4rL0ttEx on Discord](https://discord.com/users/1301679891724501004)
 
 ---
 
 ## Tech & Tools
 
-**Languages**, from the ones I find easiest to the hardest
+**Languages**, from the ones I find easiest to the hardest:
 
 <p>
   <img src="images/badges/python.svg" alt="Python" height="38">
@@ -29,7 +29,7 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
   <img src="images/badges/cpp.svg" alt="C++" height="38">
 </p>
 
-**Currently learning**, I don't know all of them yet
+**Currently learning**, I don't know all of them just yet:
 
 <p>
   <img src="images/badges/ruby-progress.svg" alt="Ruby, 13% learned" height="38">
