@@ -1,4 +1,4 @@
-<a href="https://xch4rl0ttex.github.io"><img src="images/banner.png" alt="xCh4rL0ttEx: MCBE Script Developer, CEO of Sentinel Systems, Gamer girl, Alt girl" width="100%"></a>
+<a href="https://xcharlottex.info"><img src="images/banner.png" alt="xCh4rL0ttEx: MCBE Script Developer, CEO of Sentinel Systems, Gamer girl, Alt girl" width="100%"></a>
 
 # Hey there, I'm xCh4rL0ttEx
 
@@ -6,7 +6,7 @@
 Gamer girl with black eyeliner, big headphones and an energy drink never far away.
 
 - **Focus:** Script API systems and add-ons for Minecraft Bedrock
-- **Website:** [xch4rl0ttex.github.io](https://xch4rl0ttex.github.io)
+- **Website:** [xcharlottex.info](https://xcharlottex.info)
 - **Location:** Sheffield, UK
 - **Running:** [Sentinel-Database](https://sentinel-database.org/), co-owned and run with a small team of devs
 - **Contact:** [xcharl0ttex on Discord](https://discord.com/users/1301679891724501004)
@@ -87,7 +87,7 @@ The company that owns and operates Sentinel-Database. I'm the founder and CEO.
 - **Playing:** Minecraft, Fallout 4, Skyrim, Mirror's Edge Catalyst, Dying Light 2 and The Witcher 3. Single player mostly
 - **Listening to:** the same few songs on loop
 
-More about all of it on [my website](https://xch4rl0ttex.github.io).
+More about all of it on [my website](https://xcharlottex.info).
 
 ---
 
