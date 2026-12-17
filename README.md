@@ -75,7 +75,7 @@ An automated Minecraft behaviour reporting and archival system. It logs, verifie
 | **Sharing** | Partner networks, shared reports, shared news |
 | **Admin** | Admin hub, Sentinel AI, Discord bot |
 
-### [Sentinel-Anticheat](https://github.com/xCh4rL0ttEx/Sentinel-Anticheat)
+### [Sentinel-Anticheat](https://github.com/xCh4rL0ttEx/xCh4rL0ttEx-Sentinel-Anticheat)
 
 An anti-cheat plugin for Minecraft Java servers running Paper. It checks for reach, fast break and chat spam, then alerts staff so they can take a look. Nobody gets kicked or banned automatically.
 
