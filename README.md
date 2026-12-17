@@ -32,7 +32,7 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 **Currently learning**, I don't know all of it yet
 
 <p>
-  <img src="images/badges/rust.svg" alt="Rust" height="38">
+  <img src="images/badges/rust-progress.svg" alt="Rust, 47% learned" height="38">
 </p>
 
 **Minecraft Bedrock**
