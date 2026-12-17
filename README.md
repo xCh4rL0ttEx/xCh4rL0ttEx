@@ -22,6 +22,7 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
   <img src="images/badges/lua.svg" alt="Lua" height="38">
   <img src="images/badges/javascript.svg" alt="JavaScript" height="38">
   <img src="images/badges/typescript.svg" alt="TypeScript" height="38">
+  <img src="images/badges/swift.svg" alt="Swift" height="38">
   <img src="images/badges/java.svg" alt="Java" height="38">
   <img src="images/badges/csharp.svg" alt="C#" height="38">
   <img src="images/badges/c.svg" alt="C" height="38">
