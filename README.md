@@ -15,17 +15,24 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 
 ## Tech & Tools
 
-**Languages**
+**Languages**, from the ones I find easiest to the hardest
 
 <p>
-  <img src="images/badges/cpp.svg" alt="C++" height="38">
   <img src="images/badges/python.svg" alt="Python" height="38">
-  <img src="images/badges/java.svg" alt="Java" height="38">
-  <img src="images/badges/csharp.svg" alt="C#" height="38">
+  <img src="images/badges/ruby.svg" alt="Ruby" height="38">
   <img src="images/badges/lua.svg" alt="Lua" height="38">
-  <img src="images/badges/rust.svg" alt="Rust" height="38">
   <img src="images/badges/javascript.svg" alt="JavaScript" height="38">
   <img src="images/badges/typescript.svg" alt="TypeScript" height="38">
+  <img src="images/badges/java.svg" alt="Java" height="38">
+  <img src="images/badges/csharp.svg" alt="C#" height="38">
+  <img src="images/badges/c.svg" alt="C" height="38">
+  <img src="images/badges/cpp.svg" alt="C++" height="38">
+</p>
+
+**Currently learning**, I don't know all of it yet
+
+<p>
+  <img src="images/badges/rust.svg" alt="Rust" height="38">
 </p>
 
 **Minecraft Bedrock**
