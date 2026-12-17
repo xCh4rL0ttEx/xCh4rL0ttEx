@@ -79,9 +79,9 @@ An automated Minecraft behaviour reporting and archival system. It logs, verifie
 
 A web app that turns English into Aurebesh, the alphabet from Star Wars, and helps you read it back. It works offline and can save your text as a picture. [See the code](https://github.com/xCh4rL0ttEx/Aurebesh-Translator)
 
-### [Bills Widget](https://github.com/xCh4rL0ttEx/bills-widget)
+### [Mobile Bills Widgets](https://github.com/xCh4rL0ttEx/bills-widget)
 
-A blank bills widget for your Home screen, on Android and iPhone. Add your own bills, tick them off as you pay them and see what's left for the month.
+A blank bills widget for your Android and iPhone home screen. Add your own bills, tick them off as you pay them and see what's left for the month.
 
 ---
 
