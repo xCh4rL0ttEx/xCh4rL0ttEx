@@ -7,7 +7,7 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 
 - **Focus:** Script API systems and add-ons for Minecraft Bedrock
 - **Website:** [xcharlottex.info](https://xcharlottex.info)
-- **Location:** Sheffield, UK
+- **Location:** Sheffield, United Kingdom
 - **Running:** [Sentinel-Database](https://sentinel-database.org/), co-owned and run with a small team of devs
 - **Contact:** [xcharl0ttex on Discord](https://discord.com/users/1301679891724501004)
 
