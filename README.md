@@ -78,7 +78,7 @@ An automated Minecraft behaviour reporting and archival system. It logs, verifie
 
 ### [Sentinel-Anticheat](https://github.com/xCh4rL0ttEx/xCh4rL0ttEx-Sentinel-Anticheat)
 
-An anti-cheat plugin for Minecraft Java servers running Paper. It checks for reach, fast break and chat spam, then alerts staff so they can take a look. Nobody gets kicked or banned automatically.
+An anti-cheat plugin for Minecraft Java servers running Paper. It checks for reach, fast break, chat spam, fly, speed and killaura, then alerts staff so they can take a look. Nobody gets kicked or banned automatically.
 
 ### [Aurebesh Translator](https://xcharlottex.info/Aurebesh-Translator/)
 
