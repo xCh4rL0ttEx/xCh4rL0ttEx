@@ -34,6 +34,7 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 <p>
   <img src="images/badges/ruby-progress.svg" alt="Ruby, 13% learned" height="38">
   <img src="images/badges/rust-progress.svg" alt="Rust, 47% learned" height="38">
+  <img src="images/badges/kotlin-progress.svg" alt="Kotlin, 77% learned" height="38">
 </p>
 
 **Minecraft Bedrock**
