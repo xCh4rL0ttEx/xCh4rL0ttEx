@@ -75,10 +75,6 @@ An automated Minecraft behaviour reporting and archival system. It logs, verifie
 | **Sharing** | Partner networks, shared reports, shared news |
 | **Admin** | Admin hub, Sentinel AI, Discord bot |
 
-### Sentinel Systems
-
-The company that owns and operates Sentinel-Database. I'm the founder and CEO.
-
 ### [Aurebesh Translator](https://xcharlottex.info/Aurebesh-Translator/)
 
 A web app that turns English into Aurebesh, the alphabet from Star Wars, and helps you read it back. It works offline and can save your text as a picture. [See the code](https://github.com/xCh4rL0ttEx/Aurebesh-Translator)
