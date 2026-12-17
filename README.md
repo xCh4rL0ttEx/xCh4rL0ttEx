@@ -79,15 +79,13 @@ An automated Minecraft behaviour reporting and archival system. It logs, verifie
 
 The company that owns and operates Sentinel-Database. I'm the founder and CEO.
 
----
+### [Aurebesh Translator](https://xcharlottex.info/Aurebesh-Translator/)
 
-## Off the keyboard
+A web app that turns English into Aurebesh, the alphabet from Star Wars, and helps you read it back. It works offline and can save your text as a picture. [See the code](https://github.com/xCh4rL0ttEx/Aurebesh-Translator)
 
-- **Driving:** a fully rebuilt 2007 Subaru Impreza WRX on E85. Built, not bought
-- **Playing:** Minecraft, Fallout 4, Skyrim, Mirror's Edge Catalyst, Dying Light 2 and The Witcher 3. Single player mostly
-- **Listening to:** the same few songs on loop
+### [Bills Widget](https://github.com/xCh4rL0ttEx/bills-widget)
 
-More about all of it on [my website](https://xcharlottex.info).
+A blank bills widget for your Home screen, on Android and iPhone. Add your own bills, tick them off as you pay them and see what's left for the month.
 
 ---
 
