@@ -62,6 +62,23 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 
 ---
 
+## My Setup
+
+| Part | What I use |
+| :--- | :--- |
+| **OS** | Linux Mint (Cinnamon edition) |
+| **CPU** | AMD Ryzen 9 5900X (12 cores, AM4) |
+| **CPU Cooler** | Arctic Liquid Freezer III 360 (360 mm AIO) |
+| **Motherboard** | B550 ATX motherboard (3 M.2 slots) |
+| **RAM** | 32 GB (2 x 16 GB) DDR4-3600 CL16 |
+| **Main Storage** | MSI SPATIUM M482 1 TB PCIe 4.0 NVMe |
+| **Secondary Storage** | 2 x MSI SPATIUM M461 4 TB PCIe 4.0 NVMe |
+| **GPU** | MSI GAMING X SLIM RTX 4070 Ti SUPER 16 GB |
+| **Case** | MSI MPG Sekira 100P ATX mid tower |
+| **Power Supply** | MSI A750GL PCIE5 750 W 80+ Gold |
+
+---
+
 ## Projects
 
 ### [Sentinel-Database](https://sentinel-database.org/)
