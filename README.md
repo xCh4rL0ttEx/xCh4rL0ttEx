@@ -94,19 +94,11 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 
 ### [Sentinel-Database](https://sentinel-database.org/)
 
-An automated Minecraft behaviour reporting and archival system. It logs, verifies and archives player behaviour across servers, so repeat offenders can't just hop to the next one.
-
-| Area | What it covers |
-| :--- | :--- |
-| **Reporting** | Minecraft reports, Discord reports, report archives, evidence media |
-| **Tracking** | Hacker stats, flagged players, escalations, suspicious keywords |
-| **Lookups** | XUID, Minecraft UUID, Discord ID |
-| **Sharing** | Partner networks, shared reports, shared news |
-| **Admin** | Admin hub, Sentinel AI, Discord bot |
+An automated Minecraft behaviour reporting and archival system. It logs, verifies and archives player behaviour across servers, so repeat offenders can't just hop to the next one. It takes reports from Minecraft and Discord with evidence media and keeps them archived, tracks hacker stats, flagged players, escalations and suspicious keywords, and lets you look players up by XUID, Minecraft UUID or Discord ID. Reports and news are shared with partner networks, and it's all run from an admin hub with Sentinel AI and a Discord bot.
 
 ### [Sentinel-Anticheat](https://github.com/xCh4rL0ttEx/xCh4rL0ttEx-Sentinel-Anticheat)
 
-An anti-cheat plugin for Minecraft Java servers running Paper. It checks for reach, fast break, chat spam, fly, speed and killaura, then alerts staff so they can take a look. Nobody gets kicked or banned automatically.
+An anti-cheat plugin for Minecraft Java servers running Paper. It checks for reach, fast break, chat spam, fly, speed and killaura, then alerts staff so they can take a look. Nobody gets kicked or banned automatically. [See the code](https://github.com/xCh4rL0ttEx/xCh4rL0ttEx-Sentinel-Anticheat)
 
 ### [Player List HUD](https://github.com/xCh4rL0ttEx/Player-List-HUD)
 
