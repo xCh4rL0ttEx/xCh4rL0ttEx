@@ -98,15 +98,15 @@ An automated Minecraft behaviour reporting and archival system. It logs, verifie
 
 ### [Sentinel-Anticheat](https://github.com/xCh4rL0ttEx/xCh4rL0ttEx-Sentinel-Anticheat)
 
-An anti-cheat plugin for Minecraft Java servers running Paper. It checks for reach, fast break, chat spam, fly, speed and killaura, then alerts staff so they can take a look. Nobody gets kicked or banned automatically. [See the code](https://github.com/xCh4rL0ttEx/xCh4rL0ttEx-Sentinel-Anticheat)
+An anti-cheat plugin for Minecraft Java servers running Paper. It checks for reach, fast break, chat spam, fly, speed and killaura, then alerts staff so they can take a look. Nobody gets kicked or banned automatically. Every flag adds a strike and gets saved, and staff see alerts in chat under the Sentinel-AC tag. Staff commands are written in Kotlin: `/sentinel flags` to see who's been flagged, `/sentinel kick`, `/sentinel check` to switch any check on or off, and `/sentinel reload`. Every check can be tuned in `config.yml`, new settings get added to old configs on their own, and staff or trusted players can be tagged to bypass checks. It started life as a Minecraft Bedrock behaviour pack before moving over to Java. [See the code](https://github.com/xCh4rL0ttEx/xCh4rL0ttEx-Sentinel-Anticheat)
 
 ### [Player List HUD](https://github.com/xCh4rL0ttEx/Player-List-HUD)
 
-A plugin for Minecraft Java servers running Paper. It tidies up the Tab list with ranks, ping and a player count, and adds a `/players` menu with heads, pages and search. Players don't need to install anything. [See the code](https://github.com/xCh4rL0ttEx/Player-List-HUD)
+A plugin for Minecraft Java servers running Paper. It tidies up the Tab list with ranks, ping and a player count, and adds a `/players` menu with heads, pages and search. Players don't need to install anything. The top of the Tab list shows the server name and player count, the bottom shows your ping and the server's TPS, and ranks sit in front of names with the highest ranks first, sorted by name or by ping. The menu shows 45 players a page so it still works when the Tab list is full, updates while it's open, and `/players <gamertag>` opens it straight to a search. Ranks are set in `config.yml` and given out with permissions, vanished players stay hidden from anyone who isn't allowed to see them, and GitHub builds a fresh `.jar` after every change. [See the code](https://github.com/xCh4rL0ttEx/Player-List-HUD)
 
 ### [Aurebesh Translator](https://xcharlottex.info/Aurebesh-Translator/)
 
-A web app that turns English into Aurebesh, the alphabet from Star Wars, and helps you read it back. It works offline and can save your text as a picture. [See the code](https://github.com/xCh4rL0ttEx/Aurebesh-Translator)
+A web app that turns English into Aurebesh, the alphabet from Star Wars, and helps you read it back. It works offline and can save your text as a picture. The Translate page changes English to Aurebesh as you type, with a switch for the joined letters and a button to copy the letter names. The Read page lets you tap the symbols to build English back up, and the Alphabet page shows every letter. It can be installed as an app from the footer, and it's built with TypeScript, JavaScript, HTML, CSS and Ruby, with Ruby also running a command line translator, a small local API and the tests. [See the code](https://github.com/xCh4rL0ttEx/Aurebesh-Translator)
 
 ---
 
