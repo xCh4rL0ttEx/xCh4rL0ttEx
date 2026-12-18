@@ -83,7 +83,7 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 
 </td>
 <td valign="top" align="center">
-<img src="images/setup-card.svg" alt="My PC at a glance: 12 core Ryzen 9 5900X, RTX 4070 Ti SUPER 16 GB, 32 GB DDR4, 9 TB NVMe, 360 mm AIO, 750 W 80+ Gold, Linux Mint" width="330">
+<img src="images/setup-card.svg" alt="My PC at a glance, as a Linux Mint desktop: 12 core Ryzen 9 5900X, RTX 4070 Ti SUPER 16 GB, 32 GB DDR4, 9 TB NVMe, 360 mm AIO, 750 W 80+ Gold, Linux Mint" width="330">
 </td>
 </tr>
 </table>
