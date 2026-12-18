@@ -64,6 +64,10 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 
 ## My Setup
 
+<table>
+<tr>
+<td valign="top">
+
 | Part | What I use |
 | :--- | :--- |
 | **OS** | Linux Mint (Cinnamon edition) |
@@ -76,6 +80,13 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 | **GPU** | MSI GAMING X SLIM RTX 4070 Ti SUPER 16 GB |
 | **Case** | MSI MPG Sekira 100P ATX mid tower |
 | **Power Supply** | MSI A750GL PCIE5 750 W 80+ Gold |
+
+</td>
+<td valign="top" align="center">
+<img src="images/setup-card.svg" alt="My PC at a glance: 12 core Ryzen 9 5900X, RTX 4070 Ti SUPER 16 GB, 32 GB DDR4, 9 TB NVMe, 360 mm AIO, 750 W 80+ Gold, Linux Mint" width="330">
+</td>
+</tr>
+</table>
 
 ---
 
