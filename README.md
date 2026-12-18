@@ -97,13 +97,13 @@ An automated Minecraft behaviour reporting and archival system. It logs, verifie
 
 An anti-cheat plugin for Minecraft Java servers running Paper. It checks for reach, fast break, chat spam, fly, speed and killaura, then alerts staff so they can take a look. Nobody gets kicked or banned automatically.
 
+### [Player List HUD](https://github.com/xCh4rL0ttEx/Player-List-HUD)
+
+A plugin for Minecraft Java servers running Paper. It tidies up the Tab list with ranks, ping and a player count, and adds a `/players` menu with heads, pages and search. Players don't need to install anything. [See the code](https://github.com/xCh4rL0ttEx/Player-List-HUD)
+
 ### [Aurebesh Translator](https://xcharlottex.info/Aurebesh-Translator/)
 
 A web app that turns English into Aurebesh, the alphabet from Star Wars, and helps you read it back. It works offline and can save your text as a picture. [See the code](https://github.com/xCh4rL0ttEx/Aurebesh-Translator)
-
-### [Player List HUD](https://github.com/xCh4rL0ttEx/Player-List-HUD)
-
-A plugin for Minecraft Java servers running Paper. It tidies up the Tab list with ranks, ping and a player count, and adds a `/players` menu with heads, pages and search. Players don't need to install anything.
 
 ---
 
