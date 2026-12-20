@@ -1,0 +1,4 @@
+# languages GitHub should count
+*.py linguist-detectable
+*.svg binary
+*.png binary

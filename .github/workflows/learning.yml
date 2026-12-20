@@ -1,0 +1,26 @@
+name: Update learning badges
+on:
+  push:
+    branches: [main]
+    paths: [learning.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  badges:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install fonttools brotli
+      # same font the badges were made with
+      - run: npm pack @fontsource/space-grotesk && tar xzf fontsource-space-grotesk-*.tgz
+      - run: python tools/progress.py package/files/space-grotesk-latin-700-normal.woff2
+      - run: |
+          rm -rf package fontsource-space-grotesk-*.tgz
+          git config user.name "xCh4rL0ttEx"
+          git config user.email "xCh4rL0ttEx@protonmail.com"
+          git add images/badges README.md
+          git diff --cached --quiet || git commit -m "Update learning badges" && git push
