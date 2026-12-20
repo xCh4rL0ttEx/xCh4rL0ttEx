@@ -32,9 +32,9 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 **Currently learning**, I don't know all of them just yet:
 
 <p>
-  <img src="images/badges/ruby-progress.svg" alt="Ruby, 13% learned" height="38">
-  <img src="images/badges/rust-progress.svg" alt="Rust, 47% learned" height="38">
-  <img src="images/badges/kotlin-progress.svg" alt="Kotlin, 77% learned" height="38">
+  <img src="images/badges/ruby-progress.svg" alt="Ruby, 27% learned" height="38">
+  <img src="images/badges/rust-progress.svg" alt="Rust, 67% learned" height="38">
+  <img src="images/badges/kotlin-progress.svg" alt="Kotlin, 83% learned" height="38">
 </p>
 
 **Minecraft Bedrock**
@@ -42,7 +42,6 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 <p>
   <img src="images/badges/script-api.svg" alt="Script API" height="38">
   <img src="images/badges/behaviour-packs.svg" alt="Behaviour packs" height="38">
-  <img src="images/badges/resource-packs.svg" alt="Resource packs" height="38">
   <img src="images/badges/json-ui.svg" alt="JSON UI" height="38">
   <img src="images/badges/custom-entities.svg" alt="Custom entities and items" height="38">
   <img src="images/badges/moderation-tools.svg" alt="Moderation tools" height="38">
