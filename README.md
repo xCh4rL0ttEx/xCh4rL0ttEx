@@ -32,9 +32,9 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 **Currently learning**, I don't know all of them just yet:
 
 <p>
-  <img src="images/badges/ruby-progress.svg" alt="Ruby, 39% learned" height="38">
-  <img src="images/badges/rust-progress.svg" alt="Rust, 67% learned" height="38">
-  <img src="images/badges/kotlin-progress.svg" alt="Kotlin, 83% learned" height="38">
+  <img src="images/badges/ruby-progress.svg?v=39" alt="Ruby, 39% learned" height="38">
+  <img src="images/badges/rust-progress.svg?v=67" alt="Rust, 67% learned" height="38">
+  <img src="images/badges/kotlin-progress.svg?v=83" alt="Kotlin, 83% learned" height="38">
 </p>
 
 **Minecraft Bedrock**

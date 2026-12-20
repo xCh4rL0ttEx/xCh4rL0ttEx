@@ -62,5 +62,7 @@ for name, percent in learning.items():
     percent = max(0, min(100, int(percent)))
     redraw(name, percent)
     text = re.sub(rf'alt="{re.escape(name)}, \d+% learned"', f'alt="{name}, {percent}% learned"', text)
+    # new link each time, so GitHub doesn't show an old saved picture
+    text = re.sub(rf'src="images/badges/{name.lower()}-progress\.svg(\?v=\d+)?"', f'src="images/badges/{name.lower()}-progress.svg?v={percent}"', text)
     print(f"{name}: {percent}%")
 readme.write_text(text)
