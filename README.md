@@ -111,6 +111,10 @@ A plugin for Minecraft Java servers running Paper that lets players put money on
 
 A plugin for Minecraft Java servers running Paper that gives every player a balance, made to go with Player Bounties. New players get starting money, `/balance` shows what you've got, `/pay` sends money to other players even when they're offline, and `/baltop` lists the richest players with pages and the server total. Admins can give, take, set or reset money with `/eco`. The currency symbol, names, decimal places, starting money and an optional highest balance are all set in `config.yml`, and balances save every minute and when the server stops. It plugs into Vault, so any other plugin that uses Vault for money works with it too. Written in Java and Kotlin. [See the code](https://github.com/xCh4rL0ttEx/Player-Economy)
 
+### [One in a Binary](https://xcharlottex.info/1inabinary/)
+
+A daily coding trivia game where the rarest answer wins. Everyone gets the same 7 prompts each day, like "Name a Git command" or "Name an HTML tag", with 25 seconds for each. Any valid answer scores, but the more obscure it is the more it's worth, from Hello World up through Works on My Machine, Undocumented and Legacy Code. Each prompt also hides one answer, picked fresh every day, worth the full 100: the One in a Binary. There are over 1,300 answers across 24 prompts, small typos are forgiven, and there's an unlimited mode, stats with streaks, and a result you can paste into Discord. The game is written in TypeScript, a Rust checker scans every answer for mistakes on each push, and a Ruby script shows any day's prompts ahead of time. [Play it](https://xcharlottex.info/1inabinary/) · [See the code](https://github.com/xCh4rL0ttEx/1inabinary)
+
 ---
 
 <sub>© 2026 xCh4rL0ttEx. All rights reserved. Please don't copy or reuse the text or images.</sub>
