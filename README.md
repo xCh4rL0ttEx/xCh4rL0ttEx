@@ -24,6 +24,7 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
   <img src="images/badges/typescript.svg" alt="TypeScript" height="38">
   <img src="images/badges/swift.svg" alt="Swift" height="38">
   <img src="images/badges/java.svg" alt="Java" height="38">
+  <img src="images/badges/kotlin.svg" alt="Kotlin" height="38">
   <img src="images/badges/csharp.svg" alt="C#" height="38">
   <img src="images/badges/c.svg" alt="C" height="38">
   <img src="images/badges/cpp.svg" alt="C++" height="38">
@@ -34,7 +35,6 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 <p>
   <img src="images/badges/ruby-progress.svg?v=39" alt="Ruby, 39% learned" height="38">
   <img src="images/badges/rust-progress.svg?v=67" alt="Rust, 67% learned" height="38">
-  <img src="images/badges/kotlin-progress.svg?v=83" alt="Kotlin, 83% learned" height="38">
 </p>
 
 **Minecraft Bedrock**
