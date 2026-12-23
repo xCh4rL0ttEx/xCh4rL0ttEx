@@ -93,7 +93,7 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 
 ### [Sentinel-Database](https://sentinel-database.org/)
 
-An automated Minecraft behaviour reporting and archival system. It logs, verifies and archives player behaviour across servers, so repeat offenders can't just hop to the next one. It takes reports from Minecraft and Discord with evidence media and keeps them archived, tracks hacker stats, flagged players, escalations and suspicious keywords, and lets you look players up by XUID, Minecraft UUID or Discord ID. Reports and news are shared with partner networks, and it's all run from an admin hub with Sentinel AI and a Discord bot.
+An automated Minecraft behaviour reporting and archival system. It logs, verifies and archives player behaviour across servers, so repeat offenders can't just hop to the next one. It takes reports from Minecraft and Discord with evidence media and keeps them archived, tracks hacker stats, flagged players, escalations and suspicious keywords, and lets you look players up by XUID, Minecraft UUID or Discord ID. Reports and news are shared with partner networks, and it's all run from an admin hub with a Discord bot.
 
 ### [Sentinel-Anticheat](https://github.com/xCh4rL0ttEx/Sentinel-Anticheat)
 
