@@ -21,6 +21,6 @@ jobs:
       - run: |
           rm -rf package fontsource-space-grotesk-*.tgz
           git config user.name "xCh4rL0ttEx"
-          git config user.email "xCh4rL0ttEx@protonmail.com"
+          git config user.email "345789545+xCh4rL0ttEx@users.noreply.github.com"
           git add images/badges README.md
           git diff --cached --quiet || git commit -m "Update learning badges" && git push

@@ -20,6 +20,7 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
 <p>
   <img src="images/badges/python.svg" alt="Python" height="38">
   <img src="images/badges/lua.svg" alt="Lua" height="38">
+  <img src="images/badges/ruby.svg" alt="Ruby" height="38">
   <img src="images/badges/javascript.svg" alt="JavaScript" height="38">
   <img src="images/badges/kotlin.svg" alt="Kotlin" height="38">
   <img src="images/badges/csharp.svg" alt="C#" height="38">
@@ -30,10 +31,9 @@ Gamer girl with black eyeliner, big headphones and an energy drink never far awa
   <img src="images/badges/cpp.svg" alt="C++" height="38">
 </p>
 
-**Currently learning**, I don't know all of them just yet:
+**Currently learning**, I don't know all of it just yet:
 
 <p>
-  <img src="images/badges/ruby-progress.svg?v=49" alt="Ruby, 49% learned" height="38">
   <img src="images/badges/rust-progress.svg?v=67" alt="Rust, 67% learned" height="38">
 </p>
 
